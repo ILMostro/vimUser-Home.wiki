@@ -1,7 +1,7 @@
 Welcome to the vimUser-Home wiki!
 
 
-***Updated Script***
+https://ilmostro.github.io/vimUser-Home
 
 execute
 
